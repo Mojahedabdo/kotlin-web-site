@@ -7,7 +7,7 @@
     "defaults, not ie > 0, edge > 18"
   ],
   "dependencies": {
-    "@babel/core": "^7.22.10",
+    "@babel/core": "^7.29.6",
     "@babel/register": "7.15.3",
     "@jetbrains/babel-preset-jetbrains": "^2.3.1",
     "@jetbrains/kotlin-web-site-ui": "^4.9.0",
@@ -70,16 +70,16 @@
     "react-scrollbar-size": "5.0.0",
     "react-swipeable-views": "0.14.0",
     "resolve-url-loader": "4.0.0",
-    "rollup": "2.47.0",
+    "rollup": "4.62.4",
     "sass-loader": "12.1.0",
     "sha.js": "^2.4.11",
-    "svgo": "2.7.0",
+    "svgo": "2.8.3",
     "svgo-loader": "3.0.0",
     "tslib": "2.2.0",
     "url-loader": "^4.0.0",
     "use-match-media-hook": "1.0.1",
     "validator": "13.7.0",
-    "webpack": "5.94.0",
+    "webpack": "5.109.2",
     "whatwg-fetch": "2.0.2"
   },
   "devDependencies": {
@@ -88,7 +88,7 @@
     "eslint": "8.14.0",
     "eslint-config-next": "12.1.6",
     "eslint-config-prettier": "8.5.0",
-    "next": "^13.5.6",
+    "next": "^15.5.21",
     "next-compose-plugins": "^2.2.1",
     "next-global-css": "^1.3.1",
     "next-optimized-images": "3.0.0-canary.10",
@@ -101,7 +101,7 @@
     "the-platform": "0.10.1",
     "typescript": "4.6.3",
     "webpack-cli": "5.1.4",
-    "webpack-dev-server": "^4.3.1",
+    "webpack-dev-server": "^5.2.6",
     "yaml-loader": "0.7.0"
   },
   "resolutions": {
